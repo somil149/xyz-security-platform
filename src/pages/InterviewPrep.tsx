@@ -95,7 +95,7 @@ function QuestionCard({ q }: { q: typeof questions[0] }) {
 export function InterviewPrep() {
   return (
     <div>
-      <SectionHeader title="Interview Preparation"
+      <SectionHeader title="Strategic Scenario Library"
         subtitle="Senior Director and Principal Architect scenario library with strategic guidance, technical depth, and executive framing."
         badge="Principal Architect · Senior Director · Board Level" icon={<MessageSquare size={28} />} />
       <div className="space-y-4">

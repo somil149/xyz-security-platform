@@ -12,7 +12,7 @@ const pageTitles: Record<string, { title: string; subtitle: string }> = {
   '/roadmap': { title: 'Strategic Roadmap', subtitle: '30/90/180/365-Day Transformation Timeline' },
   '/risk-governance': { title: 'Risk Governance', subtitle: 'Enterprise Risk Management & Cyber Economics' },
   '/scenarios': { title: 'Scenario Simulations', subtitle: 'Enterprise Threat Simulation & Response' },
-  '/interview-prep': { title: 'Interview Preparation', subtitle: 'Senior Director & Principal Architect Scenarios' },
+  '/interview-prep': { title: 'Strategic Scenario Library', subtitle: 'Senior Director & Principal Architect Scenarios' },
   '/adrs': { title: 'Architecture Decisions', subtitle: 'ADR Repository & Engineering Standards' },
 }
 

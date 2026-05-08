@@ -18,7 +18,7 @@ const navItems = [
   { path: '/roadmap', label: 'Strategic Roadmap', icon: Map, group: 'Strategy' },
   { path: '/risk-governance', label: 'Risk Governance', icon: AlertTriangle, group: 'Strategy' },
   { path: '/scenarios', label: 'Scenario Simulations', icon: FlaskConical, group: 'Strategy' },
-  { path: '/interview-prep', label: 'Interview Prep', icon: MessageSquare, group: 'Prep' },
+  { path: '/interview-prep', label: 'Strategic Scenario Library', icon: MessageSquare, group: 'Prep' },
   { path: '/adrs', label: 'Architecture Decisions', icon: FileText, group: 'Prep' },
 ]
 
